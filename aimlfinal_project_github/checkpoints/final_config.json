@@ -1,0 +1,15 @@
+{
+  "labels": {
+    "cross_knee_up": 0,
+    "high_knees": 1,
+    "lunge": 2,
+    "skater_jump": 3
+  },
+  "seq_length": 30,
+  "stride": 15,
+  "facing_norm": true,
+  "no_arms": true,
+  "body_only": false,
+  "num_features": 36,
+  "target_fps": 30
+}
