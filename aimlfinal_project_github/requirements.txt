@@ -1,0 +1,11 @@
+# Python 3.10
+# CPU execution
+
+numpy
+pandas
+opencv-python
+mediapipe
+torch
+pytubefix
+scikit-learn
+matplotlib
